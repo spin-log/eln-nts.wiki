@@ -1,3 +1,3 @@
 ## 31
 
-- visit [Techmeme](https://techmeme.com/) more
+- [`qu⠶reed⠶inf`] visit [Techmeme](https://techmeme.com/) more
